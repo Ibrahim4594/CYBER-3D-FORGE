@@ -621,13 +621,4 @@ Made with 💜 by the CYBER 3D FORGE Team
 
 ---
 
-### Quick Links
-
-- [GitHub Repository](https://github.com/Ibrahim4594/CYBER-3D-FORGE)
-- [Report Bug](https://github.com/Ibrahim4594/CYBER-3D-FORGE/issues)
-- [Request Feature](https://github.com/Ibrahim4594/CYBER-3D-FORGE/issues)
-- [Discussions](https://github.com/Ibrahim4594/CYBER-3D-FORGE/discussions)
-
----
-
-**Last Updated:** November 2025 | **Version:** 2.0 | **Status:** Active Development
+new here
